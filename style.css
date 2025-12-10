@@ -1,0 +1,629 @@
+
+*
+{
+    font-family:'Times New Roman', Times, serif;
+   
+}
+
+button{
+     cursor:pointer;
+}
+
+button:hover
+{
+    background-color:white
+}
+
+.header
+{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.head1
+{
+    width: 600px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding-left: 10px;
+    margin-right:350px;
+}
+
+.head2
+{
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+}
+
+.slide1
+{
+    background-color: rgb(248, 248, 248);
+    height: 600px;
+    margin-left: 50px;
+    margin-right: 50px;
+    border-radius: 10px;
+}
+
+.anchors{
+    display: flex;
+    margin-left: 200px;
+    padding-top: 20px;
+
+}
+.anchors a{
+    padding-left: 10px;
+    text-decoration: none;
+    color:grey;
+}
+
+
+.h1{
+    text-align: center;
+    margin-top: 40px;
+}
+
+.para1
+{
+    line-height: 15px;
+    text-align: center;
+}
+
+.image1
+{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.image2
+{
+    margin-left: 10px;
+}
+
+
+.slide2
+{ 
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.para2
+{
+    margin-left: 70px;
+    
+}
+
+.slide3
+{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+  
+}
+
+.para3
+{
+    margin-right: 70px;
+}
+
+.slide4
+{
+    display: flex;
+    justify-content: center;
+    margin-top:100px ;
+}
+
+.para4
+{
+    margin-left: 70px;
+}
+
+.slide5
+{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+.para5
+{
+    margin-right: 70px;
+}
+
+.slide6
+{
+    display: flex;
+    justify-content: center;
+    margin-top:100px ;
+}
+
+.para6
+{
+    margin-left: 70px;
+}
+
+.merge h2{
+    text-align: center;
+    margin-top: 100px;
+}
+
+.slide7
+{
+     background-color: rgb(248, 248, 248);
+     display: flex;
+     justify-content: center;
+     padding-top: 30px;
+     border-radius: 10px;
+     margin-left: 220px;
+     margin-right: 220px;
+}
+
+.list
+{
+    margin-right: 50px; 
+    line-height: 15px;
+}
+
+.slide8{
+    margin-top: 100px;
+   
+}
+
+.slide8 h1,p{
+    text-align: center;
+}
+
+.boxes1
+{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+   
+}
+
+.box1{
+     width: 25%;
+  
+    height: 350px;
+    border-radius: 10px;
+    margin-right: 20px;
+     background-color: rgb(248, 248, 248);
+}
+
+.box2
+{
+width: 25%;
+   
+ border-radius: 10px;
+     height: 350px;
+      margin-right: 20px;
+       background-color: rgb(248, 248, 248);
+}
+
+.box3
+{
+   width: 25%;
+   
+    border-radius: 10px;
+        height: 350px;
+         background-color: rgb(248, 248, 248);
+}
+
+.slide9{
+    margin-top: 100px;
+}
+
+.slide9 h1,p
+{
+    text-align: center;
+}
+
+.boxes2
+{
+     display: flex;
+   justify-content: center;
+     margin-top: 40px;
+}
+
+
+.boxs1
+{    
+width: 20%;
+/* border: 1px solid black; */
+height: 550px;
+ background-color: rgb(248, 248, 248);
+ border-radius: 10px;
+ margin-right:20px ;
+}
+
+.boxs2
+{
+   width: 20%;
+   /* border: 1px solid black; */
+   height: 550px;
+    background-color: rgb(248, 248, 248);
+     border-radius: 10px;
+    margin-right:20px ;
+
+}
+
+.boxs3
+{
+    width: 20%;
+    /* border: 1px solid black; */
+    height: 550px;
+     background-color: rgb(248, 248, 248);
+      border-radius: 10px;
+      margin-right:20px ;
+}
+
+.boxs4
+{
+     width: 20%;
+     /* border: 1px solid black; */
+     height: 550px;
+      background-color: rgb(248, 248, 248);
+       border-radius: 10px;
+       margin-right:20px ;
+}
+
+.slide10
+{
+    margin-top: 100px;
+}
+
+.slide11
+{
+    margin-top: 100px;
+}
+
+.logos
+{        
+    width: 1000px;
+        margin-top: 40px;
+         display: flex;
+       flex-wrap: wrap;
+       margin-left: 200px;
+       
+}
+
+.logos h2{
+    text-align: center;
+}
+
+.logo1
+{
+    height: 250px;
+   width:300px ;
+  /* border: 1px solid black; */
+    border-radius: 10px;
+    margin-right: 20px;
+}
+
+.logo2
+{
+     height: 250px;
+      width:300px ;
+       /* border: 1px solid black; */
+         border-radius: 10px;
+           margin-right: 20px;
+    
+}
+
+.logo3
+{
+       width:300px ;
+       /* border: 1px solid black; */
+        height: 250px;
+          border-radius: 10px;
+       
+}
+.logo4
+{
+       width:300px;
+        /* border: 1px solid black; */
+         height: 250px;
+         margin-top: 10px;
+               border-radius: 10px;
+                 margin-right: 20px;
+}
+       
+
+
+.logo5
+{
+       width:300px;
+        /* border: 1px solid black; */
+         height: 250px;
+           margin-top: 10px;
+                 border-radius: 10px;
+                   margin-right: 20px;
+}
+       
+.logo6
+{
+       width:300px ;
+        /* border: 1px solid black; */
+        height: 250px;
+          margin-top: 10px;
+          border-radius: 10px;
+}
+
+.slide12
+{
+    margin-top: 100px;
+}
+
+.slide12 h1{
+    text-align: center;
+}
+
+.bars
+
+{
+  margin-top: 40px;
+  width: 900px;
+   margin-left: 250px;
+  
+}
+
+.bars h3{
+    padding-left: 10px;
+}
+
+.bar1
+{
+    border: 1px solid rgb(250, 244, 244);
+    height: 50px;
+ 
+}
+
+.bar2
+{
+    border: 1px solid rgb(250, 244, 244);
+    height: 50px;
+     
+}
+
+.bar3
+{
+    border: 1px solid rgb(250, 244, 244);
+    height: 50px;
+    
+}
+
+.bar4
+{
+    border: 1px solid rgb(250, 244, 244);
+    height: 50px;
+}
+
+.bar5
+{
+    border: 1px solid rgb(250, 244, 244);
+    height: 50px;
+    
+}
+
+.bar6
+{
+    border: 1px solid rgb(250, 244, 244);
+    height: 50px;
+    
+}
+
+.bar7
+{
+    border: 1px solid rgb(250, 244, 244);
+    height: 50px;
+    
+}
+
+.bar8
+{
+    border: 1px solid rgb(250, 244, 244);
+    height: 50px;
+   
+}
+
+.bar9
+{
+    border: 1px solid rgb(250, 244, 244);
+    height: 50px;
+    
+}
+
+.slide13
+{
+    margin-top: 100px;
+}
+
+.dabba
+{
+     display: flex;
+     justify-content: center;
+     margin-top: 40px;
+}
+
+.d1{
+width: 20%;
+/* border: 1px solid black; */
+height: 350px;
+ border-radius: 10px;
+ margin-right:20px ;
+}
+
+.d2
+{
+   width: 20%;
+   /* border: 1px solid black; */
+   height: 350px;
+     border-radius: 10px;
+    margin-right:20px ;
+
+}
+
+.d3
+{
+    width: 20%;
+    /* border: 1px solid black; */
+    height: 350px;
+      border-radius: 10px;
+      margin-right:20px ;
+}
+
+.d4
+{
+     width: 20%;
+     /* border: 1px solid black; */
+     height: 350px;
+       border-radius: 10px;
+       margin-right:20px ;
+}
+
+.slide14
+{
+    background-color: rgb(136, 253, 253);
+    height: 400px;
+    width: 920px;
+    border-radius: 10px;
+    margin-left: 230px;
+    margin-top: 100px;
+    display: flex;
+   
+   
+}
+
+.slide14 h1{
+    margin-left: 50px;
+    padding-top: 50px;
+
+}
+
+.buttons
+{
+    display: flex;
+    justify-content: start;
+    margin-left: 20px;
+}
+
+.xx1
+{
+    display: flex;
+}
+
+.src1
+{
+    display: flex;
+}
+
+.slide14 button{
+    width: 180px;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    height: 60px;
+    margin-right: 10px;
+    margin-top: 30px;
+}
+
+.s2
+{
+    margin-left: 100px;
+    margin-top: 100px;
+}
+
+.footer
+{
+    border: 1px solid black;
+    background-color:black;
+    height: 400px;
+    margin-top: 100px;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+/* 
+.foots
+{
+      display: flex;
+      justify-content: flex-start;
+   
+} */
+
+.foot-panel1
+{
+    margin-top: 70px;
+    /* margin-right: 400px; */
+}
+
+.logoes
+{
+    margin-left: 40px;
+}
+
+.foot-panel2
+{
+    margin-top: 70px;
+}
+
+.foot-panel2 a{
+    text-decoration: none;
+    color: white;
+    display: block;
+    line-height: 40px;
+}
+
+.foot-panel3
+{
+    margin-top: 70px;
+    
+}
+
+.foot-panel3 a{
+    text-decoration: none;
+    color: white;
+
+}
+.foot-panel4
+{
+    margin-top: 70px;
+}
+
+.foot-panel4 a{
+    text-decoration: none;
+    color: white;
+    display: block;
+    line-height: 40px;
+}
+
+.foot-panel5
+{
+    margin-top: 70px;
+}
+.foot-panel5 button{
+    height: 60px;
+    background-color: black;
+    border: 1px solid rgb(136, 130, 130);
+    width: 200px;
+    border-radius: 5px ;
+    color: white;
+    display: block;
+    margin-top: 15px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
